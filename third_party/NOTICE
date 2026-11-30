@@ -1,0 +1,6 @@
+RoboHarness-RL — Third-Party Attribution
+
+- ORA (Open Robot-Use Agents), Copyright 2026 ORA contributors (Apache License 2.0, https://github.com/hao-ai-lab/ORA): `liteharness/` derives from and modifies ORA's agent runtime, tool surfaces, and environment adapters.
+- RoboTwin 2.0, Copyright (c) 2025 Tianxing Chen (MIT License): vendored planner/robot adapters in `liteharness/environment/backends/robotwin/vendored/` (see `ROBOTWIN_MIT_LICENSE.txt`).
+- CaP-X, Copyright 2026 Max Fu (MIT License): portions of the vendored RoboTwin planner utilities (see `liteharness/environment/backends/robotwin/vendored/CAPX_MIT_ATTRIBUTION.md`).
+- veRL (Apache License 2.0, https://github.com/volcengine/verl): minimal RL patch in `third_party/verl/roboharness_rl.patch` (see `third_party/verl/LICENSE`).

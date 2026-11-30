@@ -1,0 +1,25 @@
+schema: liteharness.native-provider-catalog.v1
+default_profile: qwen9b_proxy_v1
+profiles:
+  qwen9b_proxy_v1:
+    protocol: openai_compatible
+    endpoint: http://127.0.0.1:8070/v1
+    model: roboharness
+    session_affinity: x_session_id_run_v1
+    recovery_window_s: 600
+    model_env: ROBOHARNESS_STUDENT_MODEL_ID
+    base_url_env: DEEPSEEK_BASE_URL
+    api_key_env: DEEPSEEK_LOW_API_KEY
+    proxy_env: []
+    reasoning_effort: low
+    context_window_tokens: 98304
+    max_output_tokens: 4096
+    stream: false
+    supports_images: true
+    qualification_schema: liteharness.native-provider-probe.v1
+    qualification_version: 1
+    auth_scheme: bearer
+    endpoint_transport: loopback_http_v1
+    admission: vision_qualified
+    usage_scope: general_api
+    source_url: https://github.com/vllm-project/vllm

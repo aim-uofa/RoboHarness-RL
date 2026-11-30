@@ -1,0 +1,249 @@
+{
+  "schema": "liteharness.tool-surface-profile.v1",
+  "call_effect_profile": null,
+  "capabilities": [
+    "policy_state",
+    "rgbd",
+    "manual",
+    "target_state_v4"
+  ],
+  "definitions": [
+    {
+      "name": "observation.dump_state",
+      "description": "Recover one current or historical policy-state snapshot by numbered step. Returned artifact identities are hash-bound; an older snapshot is evidence about that step and never proves the current scene is unchanged.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "step": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "vision.inspect",
+      "description": "Inspect one current or saved policy-visible camera image or deterministic crop. Overlays are visual annotations and do not create metric depth or hidden scene facts. Pixels use zero-based OpenCV (u,v) in the selected source image.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "camera": {
+            "type": "string"
+          },
+          "modality": {
+            "type": "string",
+            "enum": [
+              "rgb",
+              "depth"
+            ]
+          },
+          "crop": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "thumbnail",
+              "full"
+            ]
+          },
+          "step": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "required": [
+          "camera"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "geometry.query",
+      "description": "Back-project pixels, project world points, or summarize region depth from policy-visible RGB-D calibration. Invalid or missing depth fails explicitly rather than being inferred. Results use the declared world/base frame and SI units.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "camera": {
+            "type": "string"
+          },
+          "points": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "minItems": 1,
+            "maxItems": 16
+          },
+          "region": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "world_points_m": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 1,
+            "maxItems": 16
+          },
+          "window_px": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 15
+          },
+          "step": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "required": [
+          "camera"
+        ],
+        "oneOf": [
+          {
+            "required": [
+              "points"
+            ]
+          },
+          {
+            "required": [
+              "region"
+            ]
+          },
+          {
+            "required": [
+              "world_points_m"
+            ]
+          }
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "robot.read_manual",
+      "description": "Read one named section from the embodiment manual. The advertised section enum is the complete current directory; section matching is exact and case-sensitive. Read only the sections needed for the present uncertainty.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "section": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "section"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "robot.submit_action",
+      "description": "Submit one observation-bound robot target for trusted execution. A valid proposal is not an execution receipt, contact observation, grasp verdict, or task success; use the next fresh observation for measured outcome. Pose and gripper are independently optional under target_state_v4; omitted controlled dimensions preserve the execution-time measured state, and a combined request runs gripper only after motion reaches.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string",
+            "enum": [
+              "left",
+              "right"
+            ]
+          },
+          "pose": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "position_m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "orientation_xyzw": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 4,
+                "maxItems": 4
+              }
+            },
+            "required": [
+              "position_m",
+              "orientation_xyzw"
+            ],
+            "additionalProperties": false
+          },
+          "gripper": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "anyOf": [
+          {
+            "required": [
+              "pose"
+            ]
+          },
+          {
+            "required": [
+              "gripper"
+            ]
+          }
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "lifecycle_tools": [],
+  "mutation_tools": [
+    "robot.submit_action"
+  ],
+  "observation_tools": [],
+  "profile_id": "robot_runtime_v2",
+  "result_schemas": {},
+  "revision": 1,
+  "runtime_id": "robot_runtime",
+  "view_config": null,
+  "provenance": {}
+}

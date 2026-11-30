@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roboharness-rl"
+version = "0.2.0"
+description = "Replay-based robot policy reinforcement learning and evaluation"
+requires-python = ">=3.11"
+license-files = ["LICENSE", "third_party/NOTICE", "third_party/verl/LICENSE", "liteharness/environment/backends/robotwin/vendored/ROBOTWIN_MIT_LICENSE.txt", "liteharness/environment/backends/robotwin/vendored/CAPX_MIT_ATTRIBUTION.md"]
+dependencies = ["numpy", "pillow", "jinja2", "requests", "pandas", "pyarrow", "flask>=3", "httpx>=0.27,<1", "pyyaml>=6", "scipy>=1.12,<2", "opencv-python-headless>=4.10,<4.12"]
+
+[project.optional-dependencies]
+train = ["torch", "transformers", "peft", "safetensors", "ray"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["roboharness_rl*", "liteharness*"]
+
+[project.scripts]
+liteharness = "liteharness.cli:main"
+
+[tool.setuptools.package-data]
+liteharness = ["**/*.md", "**/*.json", "**/*.yaml"]

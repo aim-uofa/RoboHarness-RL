@@ -1,0 +1,180 @@
+{
+  "schema": "liteharness.native-baseline.v1",
+  "id": "native_full_explicit_motion_direct_v4",
+  "policy": {
+    "context_profile": "native_causal_context_v1",
+    "context_composition": "native_slots_v4",
+    "context_retention": "action_step_lossless_v4",
+    "summary_policy": "rollout_checkpoint_v1",
+    "memory_policy": "disabled",
+    "provider_continuation_replay": "exact_v1",
+    "initial_observation": "automatic",
+    "timeout_s": 900,
+    "max_model_calls_per_observation": 120,
+    "action_codec": "motion_action_v3",
+    "context_management": {
+      "schema": "liteharness.native-context-management.v7",
+      "causal_exact_tail_action_steps": 3,
+      "inline_media_tail_action_steps": 2,
+      "eager_large_result_bytes": 50000,
+      "eager_preview_bytes": 2048,
+      "eager_exact_deduplication": true,
+      "trigger_inline_images": 24,
+      "trigger_estimated_tokens": 48000,
+      "trigger_provider_input_ratio": 0.7,
+      "episode_checkpoint_trigger_tokens": 150000,
+      "emergency_fallback_ratio": 0.8,
+      "emergency_target_ratio": 0.65,
+      "checkpoint_target_estimated_tokens": 1200,
+      "checkpoint_max_estimated_tokens": 1600,
+      "tail_aging_stride_action_steps": 1,
+      "window_exact_tail_action_steps": 3,
+      "window_digest_max_chars": 900,
+      "window_read_only_tail_per_step": 2,
+      "window_observation_max_chars": 2500,
+      "window_tool_description_max_chars": 0,
+      "window_tool_parameter_description_max_chars": 0,
+      "window_attempt_ledger_lines": 20,
+      "window_prefix_profile": ""
+    },
+    "require_live_marker": true,
+    "provider_recovery": "same_credential_deadline_v1"
+  },
+  "required_service_capabilities": [
+    "resident_sam3_point_segmentation_v1",
+    "resident_sam3_text_grounding_v1",
+    "resident_contact_graspnet_v1"
+  ],
+  "instances": {
+    "libero_pro": {
+      "id": "libero_panda",
+      "tool_surface": "libero_placement_direct_overhead_v1",
+      "environment_prompt_profile": "student_libero_v1",
+      "runtime": {
+        "kind": "libero_pro",
+        "transport": "local_rpc",
+        "python_env": "LIBERO_PRO_PYTHON",
+        "libero_pro_root_env": "LIBERO_PRO_ROOT",
+        "data_root_env": "LIBERO_PRO_DATA_ROOT",
+        "required_libero_pro_revision": "2b910b5b5f53016bef9907632f6f840f1ce2229c",
+        "required_data_revision": "c86fc3b8293185a6f373677018ff3e37f8391602",
+        "require_gpu": true,
+        "main_camera": "agentview",
+        "policy_cameras": [
+          "agentview",
+          "wrist"
+        ],
+        "controlled_end_effector": "right",
+        "startup_timeout_s": 600,
+        "request_timeout_s": 1800,
+        "servo_max_steps": 80,
+        "workspace_profile": "libero_pro_panda_hybrid_motion_v1",
+        "motion_planner": {
+          "backend": "curobo_motion_gen",
+          "version": "v0.7.8",
+          "python_env": "CUROBO_PYTHON",
+          "root_env": "CUROBO_ROOT",
+          "required_revision": "d64c4b005459db10c5dd867d8b30a87d5bda9bdb",
+          "request_timeout_s": 600,
+          "world_model": "none"
+        },
+        "motion_profile": "liteharness/policy/embodiments/franka-panda/motion-profile-v2.json",
+        "environment_driver": "direct_libero_v1"
+      },
+      "environment_match": {
+        "environment_id": "libero_pro",
+        "embodiment_id": "franka_panda",
+        "robot_models": [
+          "Panda"
+        ],
+        "controller": "CUROBO_JOINT_POSITION+OSC_POSE",
+        "public_cameras": [
+          "agentview",
+          "wrist"
+        ]
+      },
+      "public_geometry_descriptor": "liteharness/policy/embodiments/franka-panda/descriptor-public-geometry-direct-v1-controller-feedback-v1-session-split-v1.json",
+      "policy_context": {
+        "schema": "liteharness.policy-context.v3",
+        "harness_system": [
+          "liteharness/policy/prompts/student_libero_v1/system.md"
+        ],
+        "project_instructions": [
+          "liteharness/policy/prompts/student_libero_v1/rules.md"
+        ],
+        "episode_task": [
+          "liteharness/policy/prompts/episode_task.md"
+        ],
+        "tool_manual": []
+      }
+    },
+    "robotwin": {
+      "id": "robotwin_aloha",
+      "tool_surface": "robotwin_toolchain_b2_closed_noservo_v2",
+      "environment_prompt_profile": "student_v2",
+      "runtime": {
+        "kind": "robotwin",
+        "transport": "local_rpc",
+        "python_env": "ROBOTWIN_PYTHON",
+        "root_env": "ROBOTWIN_ROOT",
+        "required_revision": "cf4872cc90538fd4bca761c8db912d8f65e49f2b",
+        "require_gpu": true,
+        "main_camera": "head_camera",
+        "policy_cameras": [
+          "head_camera",
+          "front_camera",
+          "left_camera",
+          "right_camera"
+        ],
+        "policy_observer_camera": false,
+        "environment_signal_policy": "lifecycle_only",
+        "startup_timeout_s": 600,
+        "request_timeout_s": 1800,
+        "task_config": "demo_randomized",
+        "workspace_bounds_m": {
+          "x": [
+            -0.6,
+            0.6
+          ],
+          "y": [
+            -0.4,
+            0.4
+          ],
+          "z": [
+            0.7,
+            1.45
+          ]
+        },
+        "control_profile": "liteharness/policy/embodiments/aloha-agilex/control-profile-v10.json"
+      },
+      "environment_match": {
+        "environment_id": "robotwin",
+        "embodiment_id": "aloha_agilex",
+        "robot_models": [
+          "ALOHA-AgileX"
+        ],
+        "controller": "motion_action_v3",
+        "public_cameras": [
+          "head_camera",
+          "front_camera",
+          "left_camera",
+          "right_camera"
+        ]
+      },
+      "public_geometry_descriptor": "liteharness/policy/embodiments/aloha-agilex/descriptor-public-geometry-v5-session-split-v1.json",
+      "policy_context": {
+        "schema": "liteharness.policy-context.v3",
+        "harness_system": [
+          "liteharness/policy/prompts/student_v2/system.md"
+        ],
+        "project_instructions": [
+          "liteharness/policy/prompts/student_v2/rules.md"
+        ],
+        "episode_task": [
+          "liteharness/policy/prompts/episode_task.md"
+        ],
+        "tool_manual": []
+      }
+    }
+  }
+}

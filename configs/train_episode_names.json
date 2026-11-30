@@ -1,0 +1,463 @@
+{
+  "schema": "liteharness.robotwin_episode_names.v1",
+  "split": "seen",
+  "generator": "RoboTwin description/utils/generate_episode_instructions.py (cf4872c), ORA draw rule",
+  "episodes": {
+    "place_a2b_left:s100020": {
+      "instruction": "Put the blue bell to the left of the rubikscube with smooth square tiles",
+      "episode_info": {
+        "{A}": "050_bell/base1",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100021": {
+      "instruction": "Set the square-shaped tea box on the left side of the brown-bottomed bell.",
+      "episode_info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100022": {
+      "instruction": "Using the right arm, set the light gray soap bar to the left of the smooth crusty small bread.",
+      "episode_info": {
+        "{A}": "107_soap/base1",
+        "{B}": "075_bread/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100023": {
+      "instruction": "Using the right arm, place the medium-sized bread on the left of the small plastic rubikscube",
+      "episode_info": {
+        "{A}": "075_bread/base4",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100024": {
+      "instruction": "With the right arm, stick the yellow and red playingcards box left of the red cuboid-shaped tea-box",
+      "episode_info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "112_tea-box/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100030": {
+      "instruction": "Use the right arm to put the smooth cardboard coffee-box left of the small stapler",
+      "episode_info": {
+        "{A}": "113_coffee-box/base1",
+        "{B}": "048_stapler/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100033": {
+      "instruction": "Shift the bread loaf with square shape and position it left of the bell with metallic top and plastic base.",
+      "episode_info": {
+        "{A}": "075_bread/base6",
+        "{B}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100034": {
+      "instruction": "Move the green box with tea label to the left of the rubikscube cube shape.",
+      "episode_info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "073_rubikscube/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100035": {
+      "instruction": "With the right arm, position the rubikscube with six colored faces left of the blue stapler",
+      "episode_info": {
+        "{A}": "073_rubikscube/base0",
+        "{B}": "048_stapler/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100036": {
+      "instruction": "Grab the smooth light brown coffee box with the right arm and set left of the mouse with scroll wheel",
+      "episode_info": {
+        "{A}": "113_coffee-box/base4",
+        "{B}": "047_mouse/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100037": {
+      "instruction": "With the right arm, move the light yellow tea box to the left side of the rubikscube with rotating faces.",
+      "episode_info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "073_rubikscube/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100039": {
+      "instruction": "Using the left arm, place the bread block with light patches on the left of the silver phone",
+      "episode_info": {
+        "{A}": "075_bread/base1",
+        "{B}": "077_phone/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100040": {
+      "instruction": "Use the right arm to move the desk stapler with red body to the left of the playingcards box with white accents.",
+      "episode_info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "081_playingcards/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100043": {
+      "instruction": "Place the brown coffee box exactly to the left of the smooth black cards container",
+      "episode_info": {
+        "{A}": "113_coffee-box/base3",
+        "{B}": "081_playingcards/base2",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100045": {
+      "instruction": "With the left arm, move the soap bar with curved edges to the left side of the sleek phone.",
+      "episode_info": {
+        "{A}": "107_soap/base3",
+        "{B}": "077_phone/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100046": {
+      "instruction": "Shift the blue stapler with ergonomic curve and position it left of the slanted rectangular soap.",
+      "episode_info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "107_soap/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100047": {
+      "instruction": "Using the left arm, put the gray soap on left of the palm-sized blue toycar",
+      "episode_info": {
+        "{A}": "107_soap/base1",
+        "{B}": "057_toycar/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100049": {
+      "instruction": "Position the lightweight red stapler to the left of the tea-box",
+      "episode_info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "112_tea-box/base4",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100050": {
+      "instruction": "Move the phone with smooth glass front to the left of the glossy rectangular playingcards box.",
+      "episode_info": {
+        "{A}": "077_phone/base1",
+        "{B}": "081_playingcards/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100051": {
+      "instruction": "Position the phone with camera lens at back to the left of the beige tea-box with handle",
+      "episode_info": {
+        "{A}": "077_phone/base3",
+        "{B}": "112_tea-box/base4",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100052": {
+      "instruction": "Grab the bright blue smooth stapler with the left arm and shift it left of the dark gray mouse with smooth texture.",
+      "episode_info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "047_mouse/base0",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100053": {
+      "instruction": "Put the blue stapler to the left of the medium-sized woodenblock for stacking",
+      "episode_info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100054": {
+      "instruction": "Using the right arm, put the tea-box with top lid on left of the small black box with cards",
+      "episode_info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "081_playingcards/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100056": {
+      "instruction": "Shift the smooth soap leftward to the side of the handheld stapler",
+      "episode_info": {
+        "{A}": "107_soap/base2",
+        "{B}": "048_stapler/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100020": {
+      "instruction": "Set the brown-bottomed bell on the right side of the rubikscube showing red and white squares.",
+      "episode_info": {
+        "{A}": "050_bell/base1",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100022": {
+      "instruction": "Set the light brown box labeled for coffee on the sleek black phone's right side",
+      "episode_info": {
+        "{A}": "113_coffee-box/base0",
+        "{B}": "077_phone/base4",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100023": {
+      "instruction": "Set the rubikscube with matching color blocks right next to the medium rectangular coffee-box with handle's right side.",
+      "episode_info": {
+        "{A}": "073_rubikscube/base0",
+        "{B}": "113_coffee-box/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100024": {
+      "instruction": "Ensure the mouse for cursor control is on the right of the black shiny rectangle phone.",
+      "episode_info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "077_phone/base4",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100032": {
+      "instruction": "Using the left arm, position the square-shaped tea box to the right of the light gray soap bar.",
+      "episode_info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "107_soap/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100033": {
+      "instruction": "Use the right arm to place the golden crusted bread slice right of the simple woodenblock with slots.",
+      "episode_info": {
+        "{A}": "075_bread/base6",
+        "{B}": "086_woodenblock/base4",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100034": {
+      "instruction": "Place the rectangular soap with rounded corners using the left arm at the medium rectangular coffee-box's right",
+      "episode_info": {
+        "{A}": "107_soap/base2",
+        "{B}": "113_coffee-box/base0",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100035": {
+      "instruction": "Grab the hand-sized playingcards container with the right arm and place it right of the bell with circular body.",
+      "episode_info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100036": {
+      "instruction": "Use the right arm to position the coffee box with cup logo to the mouse with buttons and wheel's right.",
+      "episode_info": {
+        "{A}": "113_coffee-box/base4",
+        "{B}": "047_mouse/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100037": {
+      "instruction": "Put the rubikscube showing red and white squares at the right of the round bread with crusty texture",
+      "episode_info": {
+        "{A}": "073_rubikscube/base1",
+        "{B}": "075_bread/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100038": {
+      "instruction": "Bring the plastic and metal bell to the right position of the gray mouse.",
+      "episode_info": {
+        "{A}": "050_bell/base0",
+        "{B}": "047_mouse/base2",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100039": {
+      "instruction": "Set the bread with rough texture properly on the right of the rectangular phone.",
+      "episode_info": {
+        "{A}": "075_bread/base1",
+        "{B}": "077_phone/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100040": {
+      "instruction": "Place the stapler for fastening papers using the right arm at the playingcards box with white accents's right",
+      "episode_info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "081_playingcards/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100041": {
+      "instruction": "Place the small golden brown bread precisely to the right of the pink toycar shaped like real car.",
+      "episode_info": {
+        "{A}": "075_bread/base3",
+        "{B}": "057_toycar/base2",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100042": {
+      "instruction": "Direct the right arm to place the bright red tea-box with logo right of the rounded bell with flat black part.",
+      "episode_info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100043": {
+      "instruction": "Place the stapler with white metallic components on the right of the toycar with rounded compact shape.",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "057_toycar/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100045": {
+      "instruction": "Grab the playingcards pack with blue top with the left arm and place it right of the plastic stapler with metallic interior.",
+      "episode_info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "048_stapler/base6",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100046": {
+      "instruction": "Stick the stapler with smooth blue finish on the rectangular soap with slight groove pattern's right side",
+      "episode_info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "107_soap/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100049": {
+      "instruction": "Position the small red stapler to the right of the plastic tea-box.",
+      "episode_info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "112_tea-box/base4",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100051": {
+      "instruction": "Use the left arm to set the phone with unique printed back pattern right of the compact tea-box.",
+      "episode_info": {
+        "{A}": "077_phone/base3",
+        "{B}": "112_tea-box/base4",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100052": {
+      "instruction": "Using the right arm, position the cardboard playing cards box to the right of the dark mouse with slight textured sides.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "047_mouse/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100053": {
+      "instruction": "Set the rectangular coffee-box on the right side of the plastic rubikscube.",
+      "episode_info": {
+        "{A}": "113_coffee-box/base6",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100054": {
+      "instruction": "Set the palm-sized box for playing cards on the bright blue smooth soap bar's right side",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "107_soap/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100055": {
+      "instruction": "Place the metal and glass smartphone using the right arm at the soft loaf bread's right",
+      "episode_info": {
+        "{A}": "077_phone/base3",
+        "{B}": "075_bread/base4",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100056": {
+      "instruction": "Place the hand-sized rectangular soap using the right arm at the plastic blue stapler with metal parts's right",
+      "episode_info": {
+        "{A}": "107_soap/base2",
+        "{B}": "048_stapler/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100057": {
+      "instruction": "Put the small playingcards pack using the right arm on the right of the solid rectangular soap.",
+      "episode_info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "107_soap/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100058": {
+      "instruction": "Put the blue stapler with black handle area at the right of the phone with black touchscreen",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "077_phone/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100059": {
+      "instruction": "Set the solid yellow soap bar right next to the glass and metal smartphone's right side.",
+      "episode_info": {
+        "{A}": "107_soap/base0",
+        "{B}": "077_phone/base2",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100060": {
+      "instruction": "Stick the light teal toycar with white roof on the soap bar's right side",
+      "episode_info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "107_soap/base1",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100061": {
+      "instruction": "Set the cardboard coffee-box with light brown color on the bell with protruding knob's right side",
+      "episode_info": {
+        "{A}": "113_coffee-box/base0",
+        "{B}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100062": {
+      "instruction": "Set the rounded gray mouse down on the bread loaf's right side.",
+      "episode_info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "075_bread/base2",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100063": {
+      "instruction": "Ensure the rubikscube is placed on the right of the miniature teal vehicle toy.",
+      "episode_info": {
+        "{A}": "073_rubikscube/base2",
+        "{B}": "057_toycar/base5",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100064": {
+      "instruction": "Stick the red stapler for binding papers on the soft brown bread's right side",
+      "episode_info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "075_bread/base3",
+        "{a}": "right"
+      }
+    }
+  }
+}

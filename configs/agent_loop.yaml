@@ -1,0 +1,10 @@
+# verl agent loops (actor_rollout_ref.rollout.agent.agent_loop_config_path=<absolute path of this file>,
+#  actor_rollout_ref.rollout.agent.default_agent_loop=<name>).
+# verl's AgentLoopWorker fills its registry from this file (name -> entry) and instantiates the entry with
+# hydra.utils.instantiate, so the class needs no @register decorator. The name must differ from every name registered
+# in code with @register (verl's "tool_agent", "single_turn_agent", ...): a decorator runs when its module is first
+# imported, possibly after this file was loaded, and overwrites the entry with {"_target_": ...} alone, silently
+# dropping any kwargs.
+# offline replay of recorded LiteHarness episodes (roboharness_rl/rl/replay_agent_loop.py; ROBOHARNESS_REPLAY_ROOT=<dir of <task>__s<seed>/*.json>)
+- name: roboharness_replay
+  _target_: roboharness_rl.rl.replay_agent_loop.ReplayAgentLoop

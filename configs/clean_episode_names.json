@@ -1,0 +1,1923 @@
+{
+  "schema": "liteharness.robotwin_episode_names.v1",
+  "split": "unseen",
+  "generator": "RoboTwin description/utils/generate_episode_instructions.py (cf4872c), ORA draw rule",
+  "episodes": {
+    "adjust_bottle:s100023": {
+      "instruction": "Pick up the bottle with red screw cap using the correct arm",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{a}": "left"
+      }
+    },
+    "adjust_bottle:s100024": {
+      "instruction": "Pick up the green plastic bottle with ridged bottom using the correct arm",
+      "episode_info": {
+        "{A}": "001_bottle/base16",
+        "{a}": "left"
+      }
+    },
+    "adjust_bottle:s100025": {
+      "instruction": "Use the right arm to grab the bottle the green bottle",
+      "episode_info": {
+        "{A}": "001_bottle/base16",
+        "{a}": "right"
+      }
+    },
+    "adjust_bottle:s100026": {
+      "instruction": "Lift the green bottle from the table using the left arm.",
+      "episode_info": {
+        "{A}": "001_bottle/base16",
+        "{a}": "left"
+      }
+    },
+    "adjust_bottle:s100034": {
+      "instruction": "Grab the plastic soda bottle on the table and raise it.",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{a}": "right"
+      }
+    },
+    "beat_block_hammer:s100017": {
+      "instruction": "Grab the hammer with claw and smooth head and hit the block",
+      "episode_info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    "beat_block_hammer:s100019": {
+      "instruction": "Use the hammer with claw and smooth head to strike the block",
+      "episode_info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    "beat_block_hammer:s100020": {
+      "instruction": "Grab the silver hammer head and claw and strike the block",
+      "episode_info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    "beat_block_hammer:s100021": {
+      "instruction": "Use the left arm to pick up the hammer with black handle.",
+      "episode_info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    "beat_block_hammer:s100022": {
+      "instruction": "Grab the hammer with black handle and beat the block",
+      "episode_info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    "blocks_ranking_rgb:s100012": {
+      "instruction": "Arrange red block, green block, and blue block in a row with red block on the left, green block in the middle, and blue block on the right.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "right",
+        "{c}": "right"
+      }
+    },
+    "blocks_ranking_rgb:s100013": {
+      "instruction": "Place red block on the left, then set green block to its right and blue block next to green block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "left"
+      }
+    },
+    "blocks_ranking_rgb:s100014": {
+      "instruction": "Start by placing red block to the left, followed by green block next to red block, and end with blue block on the far right.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "right"
+      }
+    },
+    "blocks_ranking_rgb:s100015": {
+      "instruction": "Arrange red block, green block, and blue block from left to right in a row.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "right",
+        "{c}": "left"
+      }
+    },
+    "blocks_ranking_rgb:s100016": {
+      "instruction": "Use the left arm to arrange red block first, then use the right arm for green block, and finally use the right arm for blue block in a row.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "left",
+        "{b}": "right",
+        "{c}": "right"
+      }
+    },
+    "blocks_ranking_size:s100014": {
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "episode_info": {
+        "{A}": "large block",
+        "{B}": "medium block",
+        "{C}": "small block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "right"
+      }
+    },
+    "blocks_ranking_size:s100015": {
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "episode_info": {
+        "{A}": "large block",
+        "{B}": "medium block",
+        "{C}": "small block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "right"
+      }
+    },
+    "blocks_ranking_size:s100016": {
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "episode_info": {
+        "{A}": "large block",
+        "{B}": "medium block",
+        "{C}": "small block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "left"
+      }
+    },
+    "blocks_ranking_size:s100018": {
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "episode_info": {
+        "{A}": "large block",
+        "{B}": "medium block",
+        "{C}": "small block",
+        "{a}": "left",
+        "{b}": "right",
+        "{c}": "right"
+      }
+    },
+    "blocks_ranking_size:s100019": {
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "episode_info": {
+        "{A}": "large block",
+        "{B}": "medium block",
+        "{C}": "small block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "left"
+      }
+    },
+    "click_alarmclock:s100014": {
+      "instruction": "Tap the center top button of the alarm-clock for bedside table",
+      "episode_info": {
+        "{A}": "046_alarm-clock/base1",
+        "{a}": "right"
+      }
+    },
+    "click_alarmclock:s100015": {
+      "instruction": "Press the top center of the alarm-clock with beige screen.",
+      "episode_info": {
+        "{A}": "046_alarm-clock/base1",
+        "{a}": "right"
+      }
+    },
+    "click_alarmclock:s100016": {
+      "instruction": "Tap the center top button of the alarm-clock with beige screen",
+      "episode_info": {
+        "{A}": "046_alarm-clock/base1",
+        "{a}": "left"
+      }
+    },
+    "click_alarmclock:s100018": {
+      "instruction": "Click the top button of the alarm-clock with beige screen",
+      "episode_info": {
+        "{A}": "046_alarm-clock/base1",
+        "{a}": "left"
+      }
+    },
+    "click_alarmclock:s100019": {
+      "instruction": "Press the top center of the alarm clock with smooth finish.",
+      "episode_info": {
+        "{A}": "046_alarm-clock/base3",
+        "{a}": "left"
+      }
+    },
+    "click_bell:s100011": {
+      "instruction": "Use the right arm to press the smooth metal bell's top center.",
+      "episode_info": {
+        "{A}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "click_bell:s100012": {
+      "instruction": "Direct the right arm to click the lightweight bell with smooth surface's top.",
+      "episode_info": {
+        "{A}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "click_bell:s100013": {
+      "instruction": "Use the right arm to press the medium-sized bell's top center.",
+      "episode_info": {
+        "{A}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "click_bell:s100014": {
+      "instruction": "Direct the right arm to click the bell with raised round top's top.",
+      "episode_info": {
+        "{A}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    "click_bell:s100015": {
+      "instruction": "Use the right arm to press the bell with raised round top's top center.",
+      "episode_info": {
+        "{A}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    "dump_bin_bigbin:s100023": {
+      "instruction": "Pick up the compact tabletop trashbin and pour it.",
+      "episode_info": {
+        "{A}": "063_tabletrashbin/base10"
+      }
+    },
+    "dump_bin_bigbin:s100032": {
+      "instruction": "Grab the gray trashbin for tabletop and pour into big bin",
+      "episode_info": {
+        "{A}": "063_tabletrashbin/base7"
+      }
+    },
+    "dump_bin_bigbin:s100033": {
+      "instruction": "Take the small bin for table waste and empty it.",
+      "episode_info": {
+        "{A}": "063_tabletrashbin/base9"
+      }
+    },
+    "dump_bin_bigbin:s100036": {
+      "instruction": "Pick up the compact tabletop trashbin and pour it.",
+      "episode_info": {
+        "{A}": "063_tabletrashbin/base10"
+      }
+    },
+    "dump_bin_bigbin:s100047": {
+      "instruction": "Lift the portable gray speckled tabletrashbin and transfer the contents.",
+      "episode_info": {
+        "{A}": "063_tabletrashbin/base3"
+      }
+    },
+    "grab_roller:s100012": {
+      "instruction": "Use both arms to grab the light brown cylindrical roller.",
+      "episode_info": {
+        "{A}": "102_roller/base0"
+      }
+    },
+    "grab_roller:s100013": {
+      "instruction": "Hold the light brown wooden roller with both arms.",
+      "episode_info": {
+        "{A}": "102_roller/base2"
+      }
+    },
+    "grab_roller:s100014": {
+      "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+      "episode_info": {
+        "{A}": "102_roller/base0"
+      }
+    },
+    "grab_roller:s100015": {
+      "instruction": "Grab the wooden roller with both arms.",
+      "episode_info": {
+        "{A}": "102_roller/base2"
+      }
+    },
+    "grab_roller:s100016": {
+      "instruction": "Grab the roller with tapered ends on the table using arms",
+      "episode_info": {
+        "{A}": "102_roller/base2"
+      }
+    },
+    "handover_block:s100012": {
+      "instruction": "Grab the red block with the left arm.",
+      "episode_info": {}
+    },
+    "handover_block:s100013": {
+      "instruction": "Grab the red block with the left arm.",
+      "episode_info": {}
+    },
+    "handover_block:s100014": {
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "episode_info": {}
+    },
+    "handover_block:s100015": {
+      "instruction": "Grab the red block with the left arm.",
+      "episode_info": {}
+    },
+    "handover_block:s100016": {
+      "instruction": "Grab the red block with the left arm.",
+      "episode_info": {}
+    },
+    "handover_mic:s100011": {
+      "instruction": "Grab the switchable microphone with teal body from the table and pass it over.",
+      "episode_info": {
+        "{A}": "018_microphone/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "handover_mic:s100012": {
+      "instruction": "Grab the compact microphone with two parts from the table and pass it across.",
+      "episode_info": {
+        "{A}": "018_microphone/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "handover_mic:s100013": {
+      "instruction": "Use one arm to hold the compact microphone with two parts and hand it over.",
+      "episode_info": {
+        "{A}": "018_microphone/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "handover_mic:s100014": {
+      "instruction": "Use one arm to hold the black and white plastic microphone and hand it over.",
+      "episode_info": {
+        "{A}": "018_microphone/base5",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "handover_mic:s100015": {
+      "instruction": "Grab the microphone with cylindrical handle and pass it to the other arm.",
+      "episode_info": {
+        "{A}": "018_microphone/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "hanging_mug:s100018": {
+      "instruction": "Pick the cylindrical mug with handle with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods.",
+      "episode_info": {
+        "{A}": "039_mug/base6",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "hanging_mug:s100019": {
+      "instruction": "Lift the lightweight mug for beverages from the table, spin it, set it down, and hang it on the dark gray rack with flat back.",
+      "episode_info": {
+        "{A}": "039_mug/base5",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "hanging_mug:s100021": {
+      "instruction": "Pick the printed beige mug with the left arm, rotate, place it, then hang it on the medium-sized rack.",
+      "episode_info": {
+        "{A}": "039_mug/base3",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "hanging_mug:s100023": {
+      "instruction": "Grab the rounded mug with glossy shine, turn it, set it on the table, then hang it on the dark gray rack with flat back.",
+      "episode_info": {
+        "{A}": "039_mug/base0",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "hanging_mug:s100024": {
+      "instruction": "Pick up the beige coffee mug, rotate it, place it on the table, and hang it on the rack with straight and slanted rods.",
+      "episode_info": {
+        "{A}": "039_mug/base3",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "lift_pot:s100028": {
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "lift_pot:s100029": {
+      "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "lift_pot:s100030": {
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "lift_pot:s100032": {
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "lift_pot:s100037": {
+      "instruction": "Hold the kitchenpot with two side handles firmly and lift it",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "move_can_pot:s100013": {
+      "instruction": "Grab the smooth sauce can and place it near the metal pot with curved handles",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base5",
+        "{B}": "105_sauce-can/base0",
+        "{a}": "left"
+      }
+    },
+    "move_can_pot:s100014": {
+      "instruction": "Grab the medium-size cylindrical sauce can and place it near the medium black kitchenpot with lid",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base4",
+        "{B}": "105_sauce-can/base2",
+        "{a}": "right"
+      }
+    },
+    "move_can_pot:s100015": {
+      "instruction": "Pick up the smooth sauce can and move it near the medium kitchenpot with black handles",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base2",
+        "{B}": "105_sauce-can/base0",
+        "{a}": "right"
+      }
+    },
+    "move_can_pot:s100016": {
+      "instruction": "Pick up the red can with white text and move it near the blue pot with cylindrical body and lid",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base3",
+        "{B}": "105_sauce-can/base6",
+        "{a}": "right"
+      }
+    },
+    "move_can_pot:s100018": {
+      "instruction": "Grab the red can with white text and place it near the cylindrical kitchenpot for cooking",
+      "episode_info": {
+        "{A}": "060_kitchenpot/base5",
+        "{B}": "105_sauce-can/base6",
+        "{a}": "right"
+      }
+    },
+    "move_pillbottle_pad:s100011": {
+      "instruction": "Use the right arm to grab the rounded white bottle with teal base and place it",
+      "episode_info": {
+        "{A}": "080_pillbottle/base5",
+        "{a}": "right"
+      }
+    },
+    "move_pillbottle_pad:s100013": {
+      "instruction": "Pick the plastic orange bottle with white lid and set it onto the pad.",
+      "episode_info": {
+        "{A}": "080_pillbottle/base3",
+        "{a}": "right"
+      }
+    },
+    "move_pillbottle_pad:s100015": {
+      "instruction": "Use the right arm to move the orange bottle onto the pad",
+      "episode_info": {
+        "{A}": "080_pillbottle/base3",
+        "{a}": "right"
+      }
+    },
+    "move_pillbottle_pad:s100017": {
+      "instruction": "Use the right arm to grab the hand-sized orange capped bottle and place it",
+      "episode_info": {
+        "{A}": "080_pillbottle/base1",
+        "{a}": "right"
+      }
+    },
+    "move_pillbottle_pad:s100018": {
+      "instruction": "Use the left arm to pick the bottle capped with textured white lid and place it.",
+      "episode_info": {
+        "{A}": "080_pillbottle/base4",
+        "{a}": "left"
+      }
+    },
+    "move_playingcard_away:s100010": {
+      "instruction": "Grab the black box with smooth surface and move it off the table.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{a}": "right"
+      }
+    },
+    "move_playingcard_away:s100011": {
+      "instruction": "Grab the playingcards with red packaging and move it off the table.",
+      "episode_info": {
+        "{A}": "081_playingcards/base1",
+        "{a}": "right"
+      }
+    },
+    "move_playingcard_away:s100012": {
+      "instruction": "Pick up the gold text on playing cards box and shift it outward.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{a}": "right"
+      }
+    },
+    "move_playingcard_away:s100013": {
+      "instruction": "Use the right arm to grab the hard black box for card deck and relocate it.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{a}": "right"
+      }
+    },
+    "move_playingcard_away:s100014": {
+      "instruction": "Use the right arm to grab the small packet of playingcards and relocate it.",
+      "episode_info": {
+        "{A}": "081_playingcards/base0",
+        "{a}": "right"
+      }
+    },
+    "move_stapler_pad:s100009": {
+      "instruction": "Move the small stapler with simple design to the Green colored mat",
+      "episode_info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    "move_stapler_pad:s100010": {
+      "instruction": "Use the right arm to move the rectangular stapler with curved corners to Red mat",
+      "episode_info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Red",
+        "{a}": "right"
+      }
+    },
+    "move_stapler_pad:s100012": {
+      "instruction": "Place the rectangular stapler with curved corners on the Blue colored mat.",
+      "episode_info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    "move_stapler_pad:s100014": {
+      "instruction": "Move the small stapler with simple design to the Gray colored mat",
+      "episode_info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    "move_stapler_pad:s100015": {
+      "instruction": "Move the blue stapler with smooth finish to the Gray mat",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    "open_laptop:s100011": {
+      "instruction": "Lift the laptop with glossy black display's lid fully.",
+      "episode_info": {
+        "{A}": "015_laptop/base10",
+        "{a}": "right"
+      }
+    },
+    "open_laptop:s100012": {
+      "instruction": "Open the laptop computer with care",
+      "episode_info": {
+        "{A}": "015_laptop/base0",
+        "{a}": "left"
+      }
+    },
+    "open_laptop:s100013": {
+      "instruction": "Grab the laptop with glossy black display and open it.",
+      "episode_info": {
+        "{A}": "015_laptop/base10",
+        "{a}": "right"
+      }
+    },
+    "open_laptop:s100014": {
+      "instruction": "Open the portable laptop carefully using the right arm.",
+      "episode_info": {
+        "{A}": "015_laptop/base9",
+        "{a}": "right"
+      }
+    },
+    "open_laptop:s100015": {
+      "instruction": "Lift the foldable laptop using the left arm",
+      "episode_info": {
+        "{A}": "015_laptop/base10",
+        "{a}": "left"
+      }
+    },
+    "open_microwave:s100016": {
+      "instruction": "Move the left arm and open the kitchen microwave with slanted shape.",
+      "episode_info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "open_microwave:s100017": {
+      "instruction": "Grab the dark gray microwave's handle and pull to open it.",
+      "episode_info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "open_microwave:s100018": {
+      "instruction": "Pull the medium-sized microwave with angled walls open with the left arm.",
+      "episode_info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "open_microwave:s100021": {
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "episode_info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "open_microwave:s100022": {
+      "instruction": "Grab the gray and yellow rectangular microwave's handle and pull to open it.",
+      "episode_info": {
+        "{A}": "044_microwave/base0",
+        "{a}": "left"
+      }
+    },
+    "pick_diverse_bottles:s100029": {
+      "instruction": "Pick up the bottle with ridged orange grip and take the curvy orange bottle with white section together.",
+      "episode_info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    "pick_diverse_bottles:s100036": {
+      "instruction": "Grab the lightweight plastic brown bottle and the medium bottle for liquids at the same time.",
+      "episode_info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base7"
+      }
+    },
+    "pick_diverse_bottles:s100042": {
+      "instruction": "Use each arm to lift a bottle: the curvy yellow plastic bottle, then the liquid container dark brown plastic.",
+      "episode_info": {
+        "{A}": "001_bottle/base1",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    "pick_diverse_bottles:s100045": {
+      "instruction": "Lift the light gray bottle using one arm and lift the green bottle using the other.",
+      "episode_info": {
+        "{A}": "001_bottle/base18",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    "pick_diverse_bottles:s100046": {
+      "instruction": "Pick up the bottle with coffee-colored body with one arm, grab the medium plastic bottle with the other.",
+      "episode_info": {
+        "{A}": "001_bottle/base9",
+        "{B}": "001_bottle/base7"
+      }
+    },
+    "pick_dual_bottles:s100011": {
+      "instruction": "Hold the brown bottle in one hand, the green plastic bottle with ridged bottom in the other.",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    "pick_dual_bottles:s100012": {
+      "instruction": "Grab the plastic soda bottle and the green plastic bottle with ridged bottom with arms.",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    "pick_dual_bottles:s100013": {
+      "instruction": "Grab the plastic soda bottle with one arm, grab the green bottle with the other.",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    "pick_dual_bottles:s100014": {
+      "instruction": "Pick the bottle with red screw cap with one arm, the green plastic bottle with ridged bottom with the other.",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    "pick_dual_bottles:s100015": {
+      "instruction": "Pick up the plastic soda bottle and the green bottle with white label simultaneously.",
+      "episode_info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    "place_a2b_left:s100003": {
+      "instruction": "Use the right arm to place the medium-sized bell left of the small rounded plastic mouse.",
+      "episode_info": {
+        "{A}": "050_bell/base0",
+        "{B}": "047_mouse/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100004": {
+      "instruction": "Place the rectangular playingcards case with patterns to the left of the beige box with golden decoration using the left arm",
+      "episode_info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "112_tea-box/base5",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100005": {
+      "instruction": "Set the paper stapler with curved handle down to the left of the woodenblock with circular sides",
+      "episode_info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "086_woodenblock/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_left:s100007": {
+      "instruction": "Set the hand-sized dark gray mouse to the left of the brown soap",
+      "episode_info": {
+        "{A}": "047_mouse/base0",
+        "{B}": "107_soap/base3",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_left:s100008": {
+      "instruction": "Grab the rubikscube with yellow top and place left of the wireless mouse with left and right buttons",
+      "episode_info": {
+        "{A}": "073_rubikscube/base2",
+        "{B}": "047_mouse/base2",
+        "{a}": "left"
+      }
+    },
+    "place_a2b_right:s100002": {
+      "instruction": "Place the bread loaf medium-sized on the blue toycar's right side.",
+      "episode_info": {
+        "{A}": "075_bread/base6",
+        "{B}": "057_toycar/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100003": {
+      "instruction": "Put the medium-sized bell to the right of the dark gray computer mouse with logo",
+      "episode_info": {
+        "{A}": "050_bell/base0",
+        "{B}": "047_mouse/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100004": {
+      "instruction": "Grab the coffee-box with mug image and place it right of the phone with rounded edges.",
+      "episode_info": {
+        "{A}": "113_coffee-box/base6",
+        "{B}": "077_phone/base0",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100005": {
+      "instruction": "Put the paper stapler with curved handle to the right of the woodenblock with circular sides.",
+      "episode_info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "086_woodenblock/base1",
+        "{a}": "right"
+      }
+    },
+    "place_a2b_right:s100006": {
+      "instruction": "Set the dark phone with shiny finish to the right of the dark gray computer mouse with logo.",
+      "episode_info": {
+        "{A}": "077_phone/base3",
+        "{B}": "047_mouse/base0",
+        "{a}": "left"
+      }
+    },
+    "place_bread_basket:s100015": {
+      "instruction": "Grab the oval bread and the bread with golden crust and drop them into the beige breadbasket.",
+      "episode_info": {
+        "{A}": "076_breadbasket/base2",
+        "{B}": "075_bread/base3",
+        "{a}": "dual",
+        "{C}": "075_bread/base1"
+      }
+    },
+    "place_bread_basket:s100016": {
+      "instruction": "Use the dual arm to pick up the oval bread and the rounded oval bread, then place them in the beige breadbasket.",
+      "episode_info": {
+        "{A}": "076_breadbasket/base4",
+        "{B}": "075_bread/base3",
+        "{a}": "dual",
+        "{C}": "075_bread/base3"
+      }
+    },
+    "place_bread_basket:s100017": {
+      "instruction": "Use the dual arm to pick the rectangular bread loaf and the palm-sized braided golden bread and place in the rectangular breadbasket.",
+      "episode_info": {
+        "{A}": "076_breadbasket/base3",
+        "{B}": "075_bread/base1",
+        "{a}": "dual",
+        "{C}": "075_bread/base0"
+      }
+    },
+    "place_bread_basket:s100018": {
+      "instruction": "Use the right arm to pick up the spongy golden brown bread and the soft rectangular bread loaf, then place them in the beige breadbasket.",
+      "episode_info": {
+        "{A}": "076_breadbasket/base4",
+        "{B}": "075_bread/base5",
+        "{a}": "right",
+        "{C}": "075_bread/base6"
+      }
+    },
+    "place_bread_basket:s100019": {
+      "instruction": "Place the small loaf-shaped bread and the small loaf-shaped bread into the beige breadbasket using the right arm",
+      "episode_info": {
+        "{A}": "076_breadbasket/base2",
+        "{B}": "075_bread/base6",
+        "{a}": "right",
+        "{C}": "075_bread/base6"
+      }
+    },
+    "place_bread_skillet:s100048": {
+      "instruction": "Grab the rounded oval bread and place it into the pan-shaped skillet with hole in handle.",
+      "episode_info": {
+        "{A}": "106_skillet/base0",
+        "{B}": "075_bread/base3",
+        "{a}": "right"
+      }
+    },
+    "place_bread_skillet:s100060": {
+      "instruction": "Pick the spongy golden brown bread up and place it in the iron skillet for frying foods",
+      "episode_info": {
+        "{A}": "106_skillet/base1",
+        "{B}": "075_bread/base5",
+        "{a}": "left"
+      }
+    },
+    "place_bread_skillet:s100064": {
+      "instruction": "Grab the square bread with light spots and drop it into the pan-shaped skillet with hole in handle.",
+      "episode_info": {
+        "{A}": "106_skillet/base0",
+        "{B}": "075_bread/base5",
+        "{a}": "right"
+      }
+    },
+    "place_bread_skillet:s100089": {
+      "instruction": "Grab the oval bread and set it in the pan-shaped skillet with hole in handle",
+      "episode_info": {
+        "{A}": "106_skillet/base0",
+        "{B}": "075_bread/base3",
+        "{a}": "right"
+      }
+    },
+    "place_bread_skillet:s100097": {
+      "instruction": "Take the bread loaf with soft surface and put it in the iron skillet for frying foods",
+      "episode_info": {
+        "{A}": "106_skillet/base1",
+        "{B}": "075_bread/base1",
+        "{a}": "left"
+      }
+    },
+    "place_burger_fries:s100010": {
+      "instruction": "Pick up the compact hamburg box and the golden fries in red holder and place them on the medium green tray for carrying.",
+      "episode_info": {
+        "{A}": "006_hamburg/base5",
+        "{B}": "008_tray/base2",
+        "{C}": "005_french-fries/base0"
+      }
+    },
+    "place_burger_fries:s100012": {
+      "instruction": "Pick up the small yellow-marked hamburg wrapper and the golden fries in red holder, then place on the medium green tray for carrying.",
+      "episode_info": {
+        "{A}": "006_hamburg/base2",
+        "{B}": "008_tray/base2",
+        "{C}": "005_french-fries/base0"
+      }
+    },
+    "place_burger_fries:s100013": {
+      "instruction": "Place the hamburg with soft texture and the Golden fries in red carton box onto the medium green tray for carrying.",
+      "episode_info": {
+        "{A}": "006_hamburg/base1",
+        "{B}": "008_tray/base2",
+        "{C}": "005_french-fries/base1"
+      }
+    },
+    "place_burger_fries:s100014": {
+      "instruction": "Use both arms to place the hamburg with light brown top and the Golden fries in red carton box on the smooth green tray.",
+      "episode_info": {
+        "{A}": "006_hamburg/base0",
+        "{B}": "008_tray/base2",
+        "{C}": "005_french-fries/base1"
+      }
+    },
+    "place_burger_fries:s100015": {
+      "instruction": "Pick up the hamburg with uneven white surface and the Crispy potato fries with red box, then place on the medium green tray for carrying.",
+      "episode_info": {
+        "{A}": "006_hamburg/base2",
+        "{B}": "008_tray/base2",
+        "{C}": "005_french-fries/base1"
+      }
+    },
+    "place_can_basket:s100012": {
+      "instruction": "Grab the light brown cylindrical can, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm.",
+      "episode_info": {
+        "{A}": "071_can/base5",
+        "{B}": "110_basket/base1",
+        "{a}": "left"
+      }
+    },
+    "place_can_basket:s100013": {
+      "instruction": "Grab the red can with white top, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space.",
+      "episode_info": {
+        "{A}": "071_can/base6",
+        "{B}": "110_basket/base0",
+        "{a}": "right"
+      }
+    },
+    "place_can_basket:s100014": {
+      "instruction": "Grab the gold and red soda can, drop it in the yellow basket with open slots, and lift the yellow basket with open slots.",
+      "episode_info": {
+        "{A}": "071_can/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left"
+      }
+    },
+    "place_can_basket:s100016": {
+      "instruction": "Pick the red can, put it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "episode_info": {
+        "{A}": "071_can/base6",
+        "{B}": "110_basket/base0",
+        "{a}": "right"
+      }
+    },
+    "place_can_basket:s100017": {
+      "instruction": "Grab the can with gold logo design, drop it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips.",
+      "episode_info": {
+        "{A}": "071_can/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "right"
+      }
+    },
+    "place_cans_plasticbox:s100026": {
+      "instruction": "Pick up the rounded can with smooth printed surface and the red can, drop them together into the smooth exterior blue plasticbox",
+      "episode_info": {
+        "{A}": "071_can/base5",
+        "{B}": "062_plasticbox/base5",
+        "{C}": "071_can/base6"
+      }
+    },
+    "place_cans_plasticbox:s100027": {
+      "instruction": "Grab the can with gold logo design, drop it in the rectangular plasticbox with locking clips, and do the same for the red can with white top.",
+      "episode_info": {
+        "{A}": "071_can/base1",
+        "{B}": "062_plasticbox/base3",
+        "{C}": "071_can/base6"
+      }
+    },
+    "place_cans_plasticbox:s100028": {
+      "instruction": "Grab the cylindrical can with smooth surface, drop it into the hard plastic rectangular box. Repeat for the red can.",
+      "episode_info": {
+        "{A}": "071_can/base2",
+        "{B}": "062_plasticbox/base5",
+        "{C}": "071_can/base6"
+      }
+    },
+    "place_cans_plasticbox:s100029": {
+      "instruction": "Lift the cylindrical brown drink can with white markings and the palm-sized red metal Coca-Cola can, drop both into the medium-sized smooth plasticbox.",
+      "episode_info": {
+        "{A}": "071_can/base5",
+        "{B}": "062_plasticbox/base3",
+        "{C}": "071_can/base3"
+      }
+    },
+    "place_cans_plasticbox:s100030": {
+      "instruction": "Grab the rounded can with smooth printed surface, drop it into the smooth exterior blue plasticbox. Repeat for the cylindrical can with bright colors.",
+      "episode_info": {
+        "{A}": "071_can/base5",
+        "{B}": "062_plasticbox/base5",
+        "{C}": "071_can/base2"
+      }
+    },
+    "place_container_plate:s100014": {
+      "instruction": "Set the container on the smooth round plate for serving with the black-bottomed cup.",
+      "episode_info": {
+        "{A}": "003_plate/base0",
+        "{B}": "021_cup/base4",
+        "{a}": "left"
+      }
+    },
+    "place_container_plate:s100015": {
+      "instruction": "Grab container with the smooth green cup, place it on the gray plate.",
+      "episode_info": {
+        "{A}": "003_plate/base0",
+        "{B}": "021_cup/base3",
+        "{a}": "right"
+      }
+    },
+    "place_container_plate:s100016": {
+      "instruction": "Place the container onto the gray plate with the cup for liquids",
+      "episode_info": {
+        "{A}": "003_plate/base0",
+        "{B}": "021_cup/base3",
+        "{a}": "left"
+      }
+    },
+    "place_container_plate:s100017": {
+      "instruction": "Set the container on the smooth round plate for serving with the light gray smooth round bowl.",
+      "episode_info": {
+        "{A}": "003_plate/base0",
+        "{B}": "002_bowl/base2",
+        "{a}": "left"
+      }
+    },
+    "place_container_plate:s100018": {
+      "instruction": "Set the container on the smooth round plate for serving with the cup with rounded edges.",
+      "episode_info": {
+        "{A}": "003_plate/base0",
+        "{B}": "021_cup/base5",
+        "{a}": "left"
+      }
+    },
+    "place_dual_shoes:s100020": {
+      "instruction": "Lift two the rounded white shoe, tips pointing left, into the rectangular Nike box for shoes.",
+      "episode_info": {
+        "{A}": "041_shoe/base1",
+        "{B}": "007_shoe-box/base0"
+      }
+    },
+    "place_dual_shoes:s100023": {
+      "instruction": "Grab two the black shoe with white midsole and set them in the rectangular Nike box for shoes, tips left.",
+      "episode_info": {
+        "{A}": "041_shoe/base0",
+        "{B}": "007_shoe-box/base0"
+      }
+    },
+    "place_dual_shoes:s100024": {
+      "instruction": "Grab two the shoe with black stripe design, point tips left, place in the orange box for keeping shoes.",
+      "episode_info": {
+        "{A}": "041_shoe/base3",
+        "{B}": "007_shoe-box/base0"
+      }
+    },
+    "place_dual_shoes:s100027": {
+      "instruction": "Pick up two the shoe with black stripes, tips left, into the orange box for keeping shoes.",
+      "episode_info": {
+        "{A}": "041_shoe/base2",
+        "{B}": "007_shoe-box/base0"
+      }
+    },
+    "place_dual_shoes:s100043": {
+      "instruction": "Grab two the brown footwear with smooth texture, point tips left, place in the orange box for keeping shoes.",
+      "episode_info": {
+        "{A}": "041_shoe/base5",
+        "{B}": "007_shoe-box/base0"
+      }
+    },
+    "place_empty_cup:s100011": {
+      "instruction": "Place the handheld round blue cup onto the small drink-protecting wooden coaster",
+      "episode_info": {
+        "{A}": "021_cup/base0",
+        "{B}": "019_coaster/base0"
+      }
+    },
+    "place_empty_cup:s100012": {
+      "instruction": "Place the blue cup carefully onto the small drink-protecting wooden coaster",
+      "episode_info": {
+        "{A}": "021_cup/base0",
+        "{B}": "019_coaster/base0"
+      }
+    },
+    "place_empty_cup:s100013": {
+      "instruction": "Place the blue cup carefully onto the light gray coaster",
+      "episode_info": {
+        "{A}": "021_cup/base0",
+        "{B}": "019_coaster/base0"
+      }
+    },
+    "place_empty_cup:s100014": {
+      "instruction": "Set the handheld round blue cup on top of the disc-shaped light gray coaster.",
+      "episode_info": {
+        "{A}": "021_cup/base0",
+        "{B}": "019_coaster/base0"
+      }
+    },
+    "place_empty_cup:s100015": {
+      "instruction": "Use arm to set the handheld round blue cup on the light gray coaster",
+      "episode_info": {
+        "{A}": "021_cup/base0",
+        "{B}": "019_coaster/base0"
+      }
+    },
+    "place_fan:s100012": {
+      "instruction": "Grab the white desk fan and set it on the Blue mat facing the robot",
+      "episode_info": {
+        "{A}": "099_fan/base4",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    "place_fan:s100013": {
+      "instruction": "Pick up the fan with small round shape and set it on the Silver mat facing the robot.",
+      "episode_info": {
+        "{A}": "099_fan/base4",
+        "{B}": "Silver",
+        "{a}": "right"
+      }
+    },
+    "place_fan:s100014": {
+      "instruction": "Pick up the fan with small round shape and set it on the Gray mat facing the robot.",
+      "episode_info": {
+        "{A}": "099_fan/base4",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    "place_fan:s100015": {
+      "instruction": "Use the right arm to grab the white desk fan, then place it on the Indigo mat facing the robot.",
+      "episode_info": {
+        "{A}": "099_fan/base4",
+        "{B}": "Indigo",
+        "{a}": "right"
+      }
+    },
+    "place_fan:s100016": {
+      "instruction": "Pick the plastic fan, place it on the Gray mat, face it toward the robot",
+      "episode_info": {
+        "{A}": "099_fan/base4",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    "place_mouse_pad:s100009": {
+      "instruction": "Pick up the the small rounded plastic mouse and set it on the Green mat.",
+      "episode_info": {
+        "{A}": "047_mouse/base0",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    "place_mouse_pad:s100010": {
+      "instruction": "Lift the the dark gray wireless mouse and drop it on the Red mat.",
+      "episode_info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "Red",
+        "{a}": "right"
+      }
+    },
+    "place_mouse_pad:s100011": {
+      "instruction": "Grab the flat-bottomed mouse and set it on the Green mat.",
+      "episode_info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    "place_mouse_pad:s100012": {
+      "instruction": "Use the right arm to pick up the wireless mouse with left and right buttons and drop it on Blue mat.",
+      "episode_info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    "place_mouse_pad:s100013": {
+      "instruction": "Pick up the the wireless mouse with left and right buttons and set it on the Black mat.",
+      "episode_info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "Black",
+        "{a}": "right"
+      }
+    },
+    "place_object_basket:s100015": {
+      "instruction": "Pick up the gold text on playing cards box and drop in the basket with rounded edges.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "place_object_basket:s100017": {
+      "instruction": "Grab the bright green toycar and put it into the yellow basket with open slots.",
+      "episode_info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "place_object_basket:s100026": {
+      "instruction": "Grab the black box with smooth surface and put it in the medium-sized basket with perforated texture.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "place_object_basket:s100027": {
+      "instruction": "Grab the rectangular playingcards pack and put it in the medium-sized basket with perforated texture.",
+      "episode_info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "place_object_basket:s100028": {
+      "instruction": "Grab the black box with smooth surface, put it in the basket with rounded edges, move the basket with rounded edges.",
+      "episode_info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "place_object_scale:s100016": {
+      "instruction": "Use the left arm to put the wireless mouse with left and right buttons on the electronicscale with rectangular base.",
+      "episode_info": {
+        "{A}": "072_electronicscale/base6",
+        "{B}": "047_mouse/base2",
+        "{a}": "left"
+      }
+    },
+    "place_object_scale:s100019": {
+      "instruction": "Pick the palm-sized black stapler up and put it on the electronicscale with black digital screen",
+      "episode_info": {
+        "{A}": "072_electronicscale/base0",
+        "{B}": "048_stapler/base1",
+        "{a}": "left"
+      }
+    },
+    "place_object_scale:s100020": {
+      "instruction": "Grab the rectangular stapler with curved corners and set it on the electronicscale flat base and stand",
+      "episode_info": {
+        "{A}": "072_electronicscale/base0",
+        "{B}": "048_stapler/base6",
+        "{a}": "left"
+      }
+    },
+    "place_object_scale:s100023": {
+      "instruction": "Grab the lightweight bell with smooth surface and drop it on the black screen electronicscale",
+      "episode_info": {
+        "{A}": "072_electronicscale/base1",
+        "{B}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "place_object_scale:s100024": {
+      "instruction": "Grab the bell with raised round top and set it on the handheld electronicscale with smooth finish",
+      "episode_info": {
+        "{A}": "072_electronicscale/base1",
+        "{B}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    "place_object_stand:s100010": {
+      "instruction": "Grab the blue stapler with smooth finish using the right arm and place on the displaystand with hollow center.",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "074_displaystand/base1",
+        "{a}": "right"
+      }
+    },
+    "place_object_stand:s100011": {
+      "instruction": "Place the rectangular remotecontrol onto the displaystand with hollow center with the right arm",
+      "episode_info": {
+        "{A}": "079_remotecontrol/base2",
+        "{B}": "074_displaystand/base1",
+        "{a}": "right"
+      }
+    },
+    "place_object_stand:s100012": {
+      "instruction": "Place the shiny red plastic stapler on the medium displaystand with smooth finish using the right arm.",
+      "episode_info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "074_displaystand/base1",
+        "{a}": "right"
+      }
+    },
+    "place_object_stand:s100013": {
+      "instruction": "Grab the palm-sized bell, then place it on the dark brown displaystand",
+      "episode_info": {
+        "{A}": "050_bell/base1",
+        "{B}": "074_displaystand/base2",
+        "{a}": "left"
+      }
+    },
+    "place_object_stand:s100014": {
+      "instruction": "Use the left arm to place the toycar with rounded body on the displaystand with hollow center",
+      "episode_info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "074_displaystand/base1",
+        "{a}": "left"
+      }
+    },
+    "place_phone_stand:s100016": {
+      "instruction": "Set the phone with rounded edges on the brown angled plastic phonestand.",
+      "episode_info": {
+        "{A}": "077_phone/base0",
+        "{B}": "078_phonestand/base2",
+        "{a}": "right"
+      }
+    },
+    "place_phone_stand:s100017": {
+      "instruction": "Set the phone with rounded edges on the adjustable phone holder.",
+      "episode_info": {
+        "{A}": "077_phone/base4",
+        "{B}": "078_phonestand/base1",
+        "{a}": "right"
+      }
+    },
+    "place_phone_stand:s100018": {
+      "instruction": "Set the handheld phone with silver frame on the L-shaped smooth brown phonestand.",
+      "episode_info": {
+        "{A}": "077_phone/base1",
+        "{B}": "078_phonestand/base2",
+        "{a}": "right"
+      }
+    },
+    "place_phone_stand:s100019": {
+      "instruction": "Set the rectangular silver phone with rounded edges on the silver arm phonestand.",
+      "episode_info": {
+        "{A}": "077_phone/base1",
+        "{B}": "078_phonestand/base1",
+        "{a}": "left"
+      }
+    },
+    "place_phone_stand:s100021": {
+      "instruction": "Set the modern phone on the angled brown phonestand.",
+      "episode_info": {
+        "{A}": "077_phone/base1",
+        "{B}": "078_phonestand/base2",
+        "{a}": "right"
+      }
+    },
+    "place_shoe:s100011": {
+      "instruction": "Use the right arm to grab the black-striped white shoe from the table and place it on the mat",
+      "episode_info": {
+        "{A}": "041_shoe/base3",
+        "{a}": "right"
+      }
+    },
+    "place_shoe:s100012": {
+      "instruction": "Grab the shoe with adjustable laces off the table and drop it on the mat",
+      "episode_info": {
+        "{A}": "041_shoe/base6",
+        "{a}": "right"
+      }
+    },
+    "place_shoe:s100013": {
+      "instruction": "Grab the red shoe off the table and drop it on the mat",
+      "episode_info": {
+        "{A}": "041_shoe/base8",
+        "{a}": "right"
+      }
+    },
+    "place_shoe:s100015": {
+      "instruction": "Pick up the smooth white shoe with laces from the table and set it on the mat",
+      "episode_info": {
+        "{A}": "041_shoe/base9",
+        "{a}": "right"
+      }
+    },
+    "place_shoe:s100016": {
+      "instruction": "Pick up the shoe model with ribbed sole from the table and set it on the mat",
+      "episode_info": {
+        "{A}": "041_shoe/base7",
+        "{a}": "left"
+      }
+    },
+    "press_stapler:s100012": {
+      "instruction": "Use the right arm to press the hand-size bright blue stapler.",
+      "episode_info": {
+        "{A}": "048_stapler/base6",
+        "{a}": "right"
+      }
+    },
+    "press_stapler:s100013": {
+      "instruction": "Press the stapler the blue stapler with smooth finish with the arm the right arm.",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{a}": "right"
+      }
+    },
+    "press_stapler:s100014": {
+      "instruction": "Use the right arm to press the stapler the rectangular stapler with curved corners.",
+      "episode_info": {
+        "{A}": "048_stapler/base6",
+        "{a}": "right"
+      }
+    },
+    "press_stapler:s100015": {
+      "instruction": "Push the stapler with white loading section down with one arm the right arm.",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{a}": "right"
+      }
+    },
+    "press_stapler:s100016": {
+      "instruction": "Use the left arm to press the paper stapler with curved handle.",
+      "episode_info": {
+        "{A}": "048_stapler/base4",
+        "{a}": "left"
+      }
+    },
+    "put_bottles_dustbin:s100013": {
+      "instruction": "Grab the yellow bottle with elongated cylinder body and place it in the simple black garbage bin, then do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "episode_info": {
+        "{A}": "114_bottle/base1",
+        "{B}": "114_bottle/base2",
+        "{C}": "114_bottle/base3",
+        "{D}": "011_dustbin/base0"
+      }
+    },
+    "put_bottles_dustbin:s100020": {
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the plastic bottle, and the plastic bottle with ridges near bottom, placing each into the smooth surface dustbin.",
+      "episode_info": {
+        "{A}": "114_bottle/base1",
+        "{B}": "114_bottle/base2",
+        "{C}": "114_bottle/base3",
+        "{D}": "011_dustbin/base0"
+      }
+    },
+    "put_bottles_dustbin:s100027": {
+      "instruction": "Move the yellow bottle with elongated cylinder body, the plastic bottle, and the bottle with red screw cap into the smooth surface dustbin on the left of the table.",
+      "episode_info": {
+        "{A}": "114_bottle/base1",
+        "{B}": "114_bottle/base2",
+        "{C}": "114_bottle/base3",
+        "{D}": "011_dustbin/base0"
+      }
+    },
+    "put_bottles_dustbin:s100028": {
+      "instruction": "Grab the yellow bottle with elongated cylinder body and place it in the smooth surface dustbin, then do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "episode_info": {
+        "{A}": "114_bottle/base1",
+        "{B}": "114_bottle/base2",
+        "{C}": "114_bottle/base3",
+        "{D}": "011_dustbin/base0"
+      }
+    },
+    "put_bottles_dustbin:s100041": {
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap, placing each into the smooth surface dustbin.",
+      "episode_info": {
+        "{A}": "114_bottle/base1",
+        "{B}": "114_bottle/base2",
+        "{C}": "114_bottle/base3",
+        "{D}": "011_dustbin/base0"
+      }
+    },
+    "put_object_cabinet:s100061": {
+      "instruction": "Open the cabinet with light wood panels's drawer and set the toycar with smooth finish inside with the other arm.",
+      "episode_info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "put_object_cabinet:s100214": {
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the skincare soap bar into it.",
+      "episode_info": {
+        "{A}": "107_soap/base3",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "put_object_cabinet:s100287": {
+      "instruction": "Open the cabinet with light wood panels's drawer and set the stapler with white loading section inside with the other arm.",
+      "episode_info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "put_object_cabinet:s100386": {
+      "instruction": "Open the cabinet with light wood panels's drawer and set the small box for playingcards inside with the other arm.",
+      "episode_info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "rotate_qrcode:s100012": {
+      "instruction": "Pick the QR code payment sign up from the table and rotate it.",
+      "episode_info": {
+        "{A}": "070_paymentsign/base2",
+        "{a}": "right"
+      }
+    },
+    "rotate_qrcode:s100013": {
+      "instruction": "Grab the QR code payment sign, lift it, and turn it to face you",
+      "episode_info": {
+        "{A}": "070_paymentsign/base2",
+        "{a}": "right"
+      }
+    },
+    "rotate_qrcode:s100014": {
+      "instruction": "Pick the paymentsign with QR code up from the table and rotate it.",
+      "episode_info": {
+        "{A}": "070_paymentsign/base0",
+        "{a}": "right"
+      }
+    },
+    "rotate_qrcode:s100015": {
+      "instruction": "Catch the black stand with angled display from the table and make it face you.",
+      "episode_info": {
+        "{A}": "070_paymentsign/base2",
+        "{a}": "right"
+      }
+    },
+    "rotate_qrcode:s100016": {
+      "instruction": "Grab the tabletop paymentsign, lift it, and rotate until the QR code faces you.",
+      "episode_info": {
+        "{A}": "070_paymentsign/base0",
+        "{a}": "left"
+      }
+    },
+    "scan_object:s100052": {
+      "instruction": "Pick the scanner for barcode scanning, grab the small tea-box, and scan it with the scanner for barcode scanning.",
+      "episode_info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "scan_object:s100055": {
+      "instruction": "Take the barcode scanner, pick the cube tea box with shiny embossed patterns, and use the scanner to perform the scan.",
+      "episode_info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "scan_object:s100063": {
+      "instruction": "Pick the handheld scanner with blue activation trigger, grab the small tea-box, and scan the small tea-box with the handheld scanner with blue activation trigger.",
+      "episode_info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "scan_object:s100064": {
+      "instruction": "Grab the compact black barcode scanner, then pick up the medium tea-box for gatherings, and use the compact black barcode scanner to scan the medium tea-box for gatherings.",
+      "episode_info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "scan_object:s100141": {
+      "instruction": "Grab the handheld scanner with blue activation trigger, take the black tea-box with golden details, and scan the black tea-box with golden details using the handheld scanner with blue activation trigger.",
+      "episode_info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "shake_bottle:s100020": {
+      "instruction": "Shake the bottle with orange cap after picking it with the left arm.",
+      "episode_info": {
+        "{A}": "001_bottle/base17",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle:s100021": {
+      "instruction": "Grab the medium-sized plastic bottle with capped top, shake it properly, then set it down.",
+      "episode_info": {
+        "{A}": "001_bottle/base10",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle:s100023": {
+      "instruction": "Grab the lightweight plastic brown bottle and shake it.",
+      "episode_info": {
+        "{A}": "001_bottle/base15",
+        "{a}": "right"
+      }
+    },
+    "shake_bottle:s100025": {
+      "instruction": "Grab the brown bottle and shake it.",
+      "episode_info": {
+        "{A}": "001_bottle/base15",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle:s100027": {
+      "instruction": "Grab the medium-sized plastic bottle with capped top and give it a shake.",
+      "episode_info": {
+        "{A}": "001_bottle/base10",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle_horizontally:s100020": {
+      "instruction": "Shake the bottle with orange cap horizontally after grabbing it.",
+      "episode_info": {
+        "{A}": "001_bottle/base17",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle_horizontally:s100021": {
+      "instruction": "Shake the medium-sized plastic bottle with capped top horizontally after grabbing it.",
+      "episode_info": {
+        "{A}": "001_bottle/base10",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle_horizontally:s100023": {
+      "instruction": "Grab the brown cylindrical bottle with label with the right arm, shake horizontally.",
+      "episode_info": {
+        "{A}": "001_bottle/base15",
+        "{a}": "right"
+      }
+    },
+    "shake_bottle_horizontally:s100025": {
+      "instruction": "Shake the lightweight plastic brown bottle horizontally after grabbing it.",
+      "episode_info": {
+        "{A}": "001_bottle/base15",
+        "{a}": "left"
+      }
+    },
+    "shake_bottle_horizontally:s100027": {
+      "instruction": "Grab the liquid container dark brown plastic and shake it horizontally.",
+      "episode_info": {
+        "{A}": "001_bottle/base10",
+        "{a}": "left"
+      }
+    },
+    "stack_blocks_three:s100011": {
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "right"
+      }
+    },
+    "stack_blocks_three:s100012": {
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "right",
+        "{c}": "right"
+      }
+    },
+    "stack_blocks_three:s100014": {
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "right"
+      }
+    },
+    "stack_blocks_three:s100015": {
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "right"
+      }
+    },
+    "stack_blocks_three:s100016": {
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "left",
+        "{b}": "right",
+        "{c}": "left"
+      }
+    },
+    "stack_blocks_two:s100009": {
+      "instruction": "Move red block to the center, then put green block on top.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "stack_blocks_two:s100010": {
+      "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_blocks_two:s100011": {
+      "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_blocks_two:s100012": {
+      "instruction": "Place red block in the middle, then stack green block on it.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    "stack_blocks_two:s100013": {
+      "instruction": "Place red block in the middle, then stack green block on it.",
+      "episode_info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_bowls_three:s100023": {
+      "instruction": "Stack the small smooth brown-rimmed bowl together one by one.",
+      "episode_info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "stack_bowls_three:s100025": {
+      "instruction": "Stack the smooth bowl with glossy finish together one by one.",
+      "episode_info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "stack_bowls_three:s100035": {
+      "instruction": "Grab the light blue bowl with darkened rim, stack them one by one.",
+      "episode_info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "stack_bowls_three:s100038": {
+      "instruction": "Position one the smooth bowl with glossy finish and stack two others on it.",
+      "episode_info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "stack_bowls_three:s100054": {
+      "instruction": "Position one the light blue bowl with darkened rim and stack two others on it.",
+      "episode_info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "stack_bowls_two:s100014": {
+      "instruction": "Place the smooth bowl with glossy finish carefully over the small smooth brown-rimmed bowl to stack them.",
+      "episode_info": {
+        "{A}": "002_bowl/base3",
+        "{B}": "002_bowl/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_bowls_two:s100015": {
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the light blue bowl with darkened rim on top.",
+      "episode_info": {
+        "{A}": "002_bowl/base3",
+        "{B}": "002_bowl/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_bowls_two:s100016": {
+      "instruction": "Place the light blue bowl with darkened rim down, then put the small smooth brown-rimmed bowl on top.",
+      "episode_info": {
+        "{A}": "002_bowl/base3",
+        "{B}": "002_bowl/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_bowls_two:s100017": {
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the small smooth brown-rimmed bowl to stack them.",
+      "episode_info": {
+        "{A}": "002_bowl/base3",
+        "{B}": "002_bowl/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "stack_bowls_two:s100020": {
+      "instruction": "Place the light blue bowl with darkened rim onto the smooth bowl with glossy finish to form a stack.",
+      "episode_info": {
+        "{A}": "002_bowl/base3",
+        "{B}": "002_bowl/base3",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "stamp_seal:s100013": {
+      "instruction": "Grab the small slanted-edged brown seal and stamp Silver",
+      "episode_info": {
+        "{A}": "100_seal/base3",
+        "{B}": "Silver",
+        "{a}": "right"
+      }
+    },
+    "stamp_seal:s100015": {
+      "instruction": "Pick the block-shaped seal with angled edges and stamp on Indigo",
+      "episode_info": {
+        "{A}": "100_seal/base3",
+        "{B}": "Indigo",
+        "{a}": "right"
+      }
+    },
+    "stamp_seal:s100016": {
+      "instruction": "Pick the block-shaped seal with angled edges and stamp on Silver",
+      "episode_info": {
+        "{A}": "100_seal/base3",
+        "{B}": "Silver",
+        "{a}": "left"
+      }
+    },
+    "stamp_seal:s100017": {
+      "instruction": "Stamp Pink using the red seal on rectangular base",
+      "episode_info": {
+        "{A}": "100_seal/base0",
+        "{B}": "Pink",
+        "{a}": "right"
+      }
+    },
+    "stamp_seal:s100018": {
+      "instruction": "Pick the small carved seal to stamp Magenta",
+      "episode_info": {
+        "{A}": "100_seal/base4",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    "turn_switch:s100013": {
+      "instruction": "Click the gray switch with slanted sides using the right arm",
+      "episode_info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    "turn_switch:s100014": {
+      "instruction": "Click the red ON OFF labeled toggle switch with the right arm",
+      "episode_info": {
+        "{A}": "056_switch/base4",
+        "{a}": "right"
+      }
+    },
+    "turn_switch:s100015": {
+      "instruction": "Activate the switch at the switch with circular black buttons",
+      "episode_info": {
+        "{A}": "056_switch/base7",
+        "{a}": "right"
+      }
+    },
+    "turn_switch:s100016": {
+      "instruction": "Click the rectangular black switch with the left arm.",
+      "episode_info": {
+        "{A}": "056_switch/base3",
+        "{a}": "left"
+      }
+    },
+    "turn_switch:s100017": {
+      "instruction": "Click the switch with angled edges with the right arm.",
+      "episode_info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    }
+  }
+}

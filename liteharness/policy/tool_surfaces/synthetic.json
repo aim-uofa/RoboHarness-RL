@@ -1,0 +1,302 @@
+{
+  "schema": "liteharness.tool-surface-profile.v1",
+  "call_effect_profile": "native_atomic_causal_effects_v1",
+  "capabilities": [
+    "rgbd",
+    "two_view_pointcloud_v1",
+    "runtime_action_v3",
+    "faithful_check_task",
+    "atomic_pose_gripper_v1",
+    "causal_observation_v1",
+    "batched_mark_overlay_v1"
+  ],
+  "definitions": [
+    {
+      "name": "observe",
+      "description": "Obtain current actual scene evidence from named policy-visible views. This is read-only. Returned images describe the world now; derived point-cloud views contain no hidden state.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "views": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "history_point_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "mark_point",
+      "description": "Measure one point from an exact returned view and pixel. Reuse point_id across complementary views when requested. This is read-only; solved XYZ is geometry, not object identity, contact, or a grasp verdict.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "point_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "view": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "point_id",
+          "view",
+          "x",
+          "y"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "preview_move",
+      "description": "Render a candidate grip-site pose without acting. Supply absolute xyz_m or delta_mm plus optional orientation axes. The returned preview_id is bound to the current actual observation. Candidate images are not actual world state.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "xyz_m": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "delta_mm": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "delta_frame": {
+            "type": "string",
+            "enum": [
+              "world",
+              "grip_site"
+            ],
+            "default": "world"
+          },
+          "approach_world": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "jaw_world": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "move_pose",
+      "description": "Execute one pose-only mutation, either from direct pose inputs or preview_id alone. It cannot open or close the gripper. Submission is not proof that the pose was reached; the next automatic actual observation reports the physical result.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "xyz_m": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "delta_mm": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "delta_frame": {
+            "type": "string",
+            "enum": [
+              "world",
+              "grip_site"
+            ],
+            "default": "world"
+          },
+          "approach_world": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "jaw_world": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "preview_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "close_gripper",
+      "description": "Execute one gripper-close mutation with no arguments. It cannot move the grip site. The next automatic actual observation reports measured aperture; closure alone is not contact or retention evidence.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "open_gripper",
+      "description": "Execute one gripper-open mutation with no arguments. It cannot move the grip site. The next automatic actual observation reports measured aperture.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "report_issue",
+      "description": "Record concise tool or context feedback without changing the world or ending the episode.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "message"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "check_task",
+      "description": "Read the faithful LIBERO task result. This is read-only and is the only policy-visible task checker on this experimental surface.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "finish_episode",
+      "description": "End the policy lifecycle. Success requires a prior check_task=true result; failure requires a reason and exhausted attempts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "success",
+              "failure",
+              "abort"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "default": ""
+          },
+          "attempts": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "outcome"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "lifecycle_tools": [
+    "finish_episode"
+  ],
+  "mutation_tools": [
+    "move_pose",
+    "close_gripper",
+    "open_gripper"
+  ],
+  "observation_tools": [
+    "observe"
+  ],
+  "profile_id": "native_atomic_causal_v1",
+  "result_schemas": {},
+  "revision": 1,
+  "runtime_id": "native_atomic_causal",
+  "view_config": null,
+  "provenance": {
+    "derived_from": "openeta_light_prompt_v2",
+    "experiment": "native-harness-exp01b",
+    "treatment": "atomic_actions_and_causal_context"
+  }
+}
